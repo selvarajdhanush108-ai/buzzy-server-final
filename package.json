@@ -1,0 +1,26 @@
+{
+  "name": "realtime-location-server",
+  "version": "1.0.0",
+  "description": "Realtime driver -> server -> passenger location streaming (Socket.IO + Express). No Docker.",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "nodemon server.js"
+  },
+  "dependencies": {
+    "cors": "2.8.5",
+    "dotenv": "17.2.3",
+    "express": "5.1.0",
+    "jsonwebtoken": "9.0.2",
+    "redis": "5.9.0",
+    "socket.io": "4.8.1"
+  },
+  "devDependencies": {
+    "nodemon": "3.1.10",
+    "socket.io-client": "4.8.1"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "license": "MIT"
+}
